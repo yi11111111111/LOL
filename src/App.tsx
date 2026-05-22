@@ -1,4 +1,4 @@
-import React from 'react'
+
 import RetroBranding from './components/RetroBranding'
 import ChatInterface from './components/ChatInterface'
 import { motion } from 'framer-motion'
